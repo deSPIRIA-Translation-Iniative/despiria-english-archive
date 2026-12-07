@@ -205,6 +205,7 @@ h1, h2, h3, h4 { font-weight: normal; color: #fff; }
 }
 .btn:active, .download:active { border-style: inset; }
 .btn-primary, .download { background: #5c0f12; border-color: #a83a32; }
+.btn:disabled { background: #242126; border-color: #504653; color: #cec4ce; cursor: default; }
 .btn-small { font-size: 15px; padding: 3px 12px; }
 
 .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
