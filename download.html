@@ -15,7 +15,7 @@
 <meta name="theme-color" content="#050506">
 <link rel="icon" type="image/png" href="assets/rip/icons/orb-amber.png">
 <link rel="apple-touch-icon" href="assets/archive/apple-touch-icon.png">
-<link rel="stylesheet" href="css/site.css?v=stage-5">
+<link rel="stylesheet" href="css/site.css?v=stage-6">
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to the archive</a>
@@ -58,7 +58,7 @@
         <li><a href="#requirements">Requirements</a></li>
         <li><a href="#install">Install steps</a></li>
         <li><a href="#checksums">Checksums</a></li>
-        <li><a href="#known-issues">Known issues</a></li>
+        <li><a href="#feedback">Feedback</a></li>
       </ul>
     </div>
 
@@ -120,24 +120,24 @@
       </div>
     </section>
 
-    <section class="panel" id="known-issues">
+    <section class="panel" id="feedback">
       <div class="panel-head">
-        <h2>Known issues</h2>
+        <h2>Leave feedback</h2>
       </div>
       <div class="panel-body">
-        <div class="two-col">
+        <form class="feedback-form" method="get" action="https://github.com/deSPIRIA-Translation-Iniative/despiria-patcher-releases/issues/new" aria-describedby="feedback-note">
           <div>
-            <p><b>Under investigation.</b> Shaft Kid's "Crack Open" attack has a reported freeze in some circumstances. We are looking into it. The experimental VMU live readout is omitted from v1.0.</p>
-            <p><b>Scalers.</b> On DCHDMI, DCDigital, or RetroGEM you may need to adjust the video mode and MagiClock. That is a setting on the scaler, not a problem with the patch.</p>
+            <label for="feedback-title">Subject</label>
+            <input id="feedback-title" name="title" type="text" maxlength="120" required>
           </div>
           <div>
-            <p><b>Found something?</b> Tell us the patch version, your emulator or console setup, the disc format, and exactly which screen. A screenshot or savestate makes our lives much easier.</p>
-            <div class="btn-row">
-              <a class="btn btn-small" href="https://github.com/deSPIRIA-Translation-Iniative/despiria-patcher-releases/issues" rel="noopener">Report a bug</a>
-              <a class="btn btn-small" href="credits.html">Credits and terms</a>
-            </div>
+            <label for="feedback-body">Feedback</label>
+            <textarea id="feedback-body" name="body" rows="6" maxlength="1200" required aria-describedby="feedback-hint"></textarea>
+            <p id="feedback-hint" class="small">For a bug report, include the patch version, your console or emulator, and what you were doing when it happened.</p>
           </div>
-        </div>
+          <p id="feedback-note" class="small">GitHub sign-in is required. You can review your feedback there before you post it as a public issue.</p>
+          <button class="btn btn-primary" type="submit">Continue to GitHub</button>
+        </form>
       </div>
     </section>
   </main>

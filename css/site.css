@@ -322,6 +322,21 @@ figure.scene figcaption { font-style: italic; font-size: 15px; color: var(--dim)
 .dl-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 12px 0; }
 .checksum { font-family: "Courier New", monospace; font-size: 14px; word-break: break-all; color: var(--dim); }
 .req-list { padding-left: 22px; }
+.feedback-form { display: grid; gap: 12px; max-width: 40rem; }
+.feedback-form label { display: block; margin-bottom: 4px; color: #fff; }
+.feedback-form input, .feedback-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #6d5e51;
+  background: #100e10;
+  color: #fff;
+  font: 16px var(--serif);
+}
+.feedback-form textarea { resize: vertical; }
+.feedback-form p { margin: 0; }
+.feedback-form textarea + p { margin-top: 4px; }
+.feedback-form .btn { justify-self: start; }
 .credits-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
 .credit { border: 1px solid var(--line); padding: 10px 12px; }
 .credit h3 { margin: 0 0 4px; font-size: 19px; text-transform: uppercase; }
