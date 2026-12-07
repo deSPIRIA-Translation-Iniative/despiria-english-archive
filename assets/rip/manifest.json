@@ -1,0 +1,2051 @@
+{
+  "cast/agate-head.png": {
+    "from": [
+      "DICGRP/XCSN15_A.PVR"
+    ],
+    "size": [
+      104,
+      104
+    ]
+  },
+  "cast/agate.png": {
+    "from": [
+      "DICGRP/XCSN15_A.PVR"
+    ],
+    "size": [
+      104,
+      228
+    ]
+  },
+  "cast/aila-head.png": {
+    "from": [
+      "DICGRP/XCSHDS_C.PVR"
+    ],
+    "size": [
+      106,
+      106
+    ]
+  },
+  "cast/aila.png": {
+    "from": [
+      "DICGRP/XCSHDS_C.PVR"
+    ],
+    "size": [
+      167,
+      235
+    ]
+  },
+  "cast/allure-head.png": {
+    "from": [
+      "DICGRP/XCSXPA_A.PVR"
+    ],
+    "size": [
+      216,
+      216
+    ]
+  },
+  "cast/allure.png": {
+    "from": [
+      "DICGRP/XCSXPA_A.PVR"
+    ],
+    "size": [
+      256,
+      238
+    ]
+  },
+  "cast/aram-head.png": {
+    "from": [
+      "DICGRP/XCSARM_A.PVR"
+    ],
+    "size": [
+      88,
+      88
+    ]
+  },
+  "cast/aram.png": {
+    "from": [
+      "DICGRP/XCSARM_A.PVR"
+    ],
+    "size": [
+      89,
+      161
+    ]
+  },
+  "cast/armed-handmaidens-head.png": {
+    "from": [
+      "DICGRP/XCSM08_A.PVR"
+    ],
+    "size": [
+      102,
+      102
+    ]
+  },
+  "cast/armed-handmaidens.png": {
+    "from": [
+      "DICGRP/XCSM08_A.PVR"
+    ],
+    "size": [
+      102,
+      235
+    ]
+  },
+  "cast/cat-girl-head.png": {
+    "from": [
+      "DICGRP/XCSHUS_A.PVR"
+    ],
+    "size": [
+      122,
+      122
+    ]
+  },
+  "cast/cat-girl.png": {
+    "from": [
+      "DICGRP/XCSHUS_A.PVR"
+    ],
+    "size": [
+      135,
+      222
+    ]
+  },
+  "cast/chani-head.png": {
+    "from": [
+      "DICGRP/XCKCHA_A.PVR"
+    ],
+    "size": [
+      118,
+      118
+    ]
+  },
+  "cast/chani.png": {
+    "from": [
+      "DICGRP/XCKCHA_A.PVR"
+    ],
+    "size": [
+      121,
+      216
+    ]
+  },
+  "cast/church-neurosurgeon-head.png": {
+    "from": [
+      "DICGRP/XCSKDC_A.PVR"
+    ],
+    "size": [
+      125,
+      125
+    ]
+  },
+  "cast/church-neurosurgeon.png": {
+    "from": [
+      "DICGRP/XCSKDC_A.PVR"
+    ],
+    "size": [
+      130,
+      228
+    ]
+  },
+  "cast/elijah-head.png": {
+    "from": [
+      "DICGRP/XCSHBS_A.PVR"
+    ],
+    "size": [
+      113,
+      113
+    ]
+  },
+  "cast/elijah.png": {
+    "from": [
+      "DICGRP/XCSHBS_A.PVR"
+    ],
+    "size": [
+      149,
+      207
+    ]
+  },
+  "cast/fiona-head.png": {
+    "from": [
+      "DICGRP/XCSH1S_A.PVR"
+    ],
+    "size": [
+      110,
+      110
+    ]
+  },
+  "cast/fiona.png": {
+    "from": [
+      "DICGRP/XCSH1S_A.PVR"
+    ],
+    "size": [
+      110,
+      217
+    ]
+  },
+  "cast/godot-head.png": {
+    "from": [
+      "DICGRP/XCSKGD_A.PVR"
+    ],
+    "size": [
+      100,
+      100
+    ]
+  },
+  "cast/godot.png": {
+    "from": [
+      "DICGRP/XCSKGD_A.PVR"
+    ],
+    "size": [
+      111,
+      209
+    ]
+  },
+  "cast/joe-head.png": {
+    "from": [
+      "DICGRP/XCSH2S_A.PVR"
+    ],
+    "size": [
+      118,
+      118
+    ]
+  },
+  "cast/joe.png": {
+    "from": [
+      "DICGRP/XCSH2S_A.PVR"
+    ],
+    "size": [
+      172,
+      216
+    ]
+  },
+  "cast/khara-shaman-head.png": {
+    "from": [
+      "DICGRP/XCKKKS_A.PVR"
+    ],
+    "size": [
+      134,
+      134
+    ]
+  },
+  "cast/khara-shaman.png": {
+    "from": [
+      "DICGRP/XCKKKS_A.PVR"
+    ],
+    "size": [
+      233,
+      245
+    ]
+  },
+  "cast/loewen-head.png": {
+    "from": [
+      "DICGRP/XCKKLB_A.PVR"
+    ],
+    "size": [
+      114,
+      114
+    ]
+  },
+  "cast/loewen.png": {
+    "from": [
+      "DICGRP/XCKKLB_A.PVR"
+    ],
+    "size": [
+      205,
+      208
+    ]
+  },
+  "cast/matryoshka-head.png": {
+    "from": [
+      "DICGRP/XCSMAT_A.PVR"
+    ],
+    "size": [
+      136,
+      136
+    ]
+  },
+  "cast/matryoshka.png": {
+    "from": [
+      "DICGRP/XCSMAT_A.PVR"
+    ],
+    "size": [
+      176,
+      249
+    ]
+  },
+  "cast/mikal-head.png": {
+    "from": [
+      "DICGRP/XCSMUH_A.PVR"
+    ],
+    "size": [
+      95,
+      95
+    ]
+  },
+  "cast/mikal.png": {
+    "from": [
+      "DICGRP/XCSMUH_A.PVR"
+    ],
+    "size": [
+      118,
+      173
+    ]
+  },
+  "cast/mutated-seth-head.png": {
+    "from": [
+      "DICGRP/XCKKST_A.PVR"
+    ],
+    "size": [
+      132,
+      132
+    ]
+  },
+  "cast/mutated-seth.png": {
+    "from": [
+      "DICGRP/XCKKST_A.PVR"
+    ],
+    "size": [
+      161,
+      240
+    ]
+  },
+  "cast/pierre-head.png": {
+    "from": [
+      "DICGRP/XCSHUE_A.PVR"
+    ],
+    "size": [
+      108,
+      108
+    ]
+  },
+  "cast/pierre.png": {
+    "from": [
+      "DICGRP/XCSHUE_A.PVR"
+    ],
+    "size": [
+      166,
+      211
+    ]
+  },
+  "cast/priest-voice-head.png": {
+    "from": [
+      "DICGRP/XCKKVO_A.PVR"
+    ],
+    "size": [
+      117,
+      117
+    ]
+  },
+  "cast/priest-voice.png": {
+    "from": [
+      "DICGRP/XCKKVO_A.PVR"
+    ],
+    "size": [
+      120,
+      213
+    ]
+  },
+  "cast/raven-head.png": {
+    "from": [
+      "DICGRP/XCSHJS_E.PVR"
+    ],
+    "size": [
+      132,
+      132
+    ]
+  },
+  "cast/raven.png": {
+    "from": [
+      "DICGRP/XCSHJS_E.PVR"
+    ],
+    "size": [
+      147,
+      240
+    ]
+  },
+  "cast/serpent-king-head.png": {
+    "from": [
+      "DICGRP/XCSMS4_A.PVR"
+    ],
+    "size": [
+      115,
+      115
+    ]
+  },
+  "cast/serpent-king.png": {
+    "from": [
+      "DICGRP/XCSMS4_A.PVR"
+    ],
+    "size": [
+      181,
+      210
+    ]
+  },
+  "cast/seth-head.png": {
+    "from": [
+      "DICGRP/XCKKXE_A.PVR"
+    ],
+    "size": [
+      104,
+      104
+    ]
+  },
+  "cast/seth.png": {
+    "from": [
+      "DICGRP/XCKKXE_A.PVR"
+    ],
+    "size": [
+      145,
+      239
+    ]
+  },
+  "cast/touko-head.png": {
+    "from": [
+      "DICGRP/XCSHQS_F.PVR"
+    ],
+    "size": [
+      120,
+      120
+    ]
+  },
+  "cast/touko.png": {
+    "from": [
+      "DICGRP/XCSHQS_F.PVR"
+    ],
+    "size": [
+      120,
+      226
+    ]
+  },
+  "cast/vi-head.png": {
+    "from": [
+      "DICGRP/XCKH16_A.PVR"
+    ],
+    "size": [
+      130,
+      130
+    ]
+  },
+  "cast/vi.png": {
+    "from": [
+      "DICGRP/XCKH16_A.PVR"
+    ],
+    "size": [
+      195,
+      238
+    ]
+  },
+  "cast/violet-head.png": {
+    "from": [
+      "DICGRP/XCKH17_H.PVR"
+    ],
+    "size": [
+      116,
+      116
+    ]
+  },
+  "cast/violet.png": {
+    "from": [
+      "DICGRP/XCKH17_H.PVR"
+    ],
+    "size": [
+      116,
+      221
+    ]
+  },
+  "faces/allure-a.png": {
+    "from": [
+      "COM_GRP/XCSXPA_A.PVR"
+    ],
+    "size": [
+      256,
+      238
+    ]
+  },
+  "faces/allure-b.png": {
+    "from": [
+      "COM_GRP/XCSXPA_B.PVR"
+    ],
+    "size": [
+      256,
+      237
+    ]
+  },
+  "faces/allure-c.png": {
+    "from": [
+      "COM_GRP/XCSXPA_C.PVR"
+    ],
+    "size": [
+      256,
+      237
+    ]
+  },
+  "faces/allure-d.png": {
+    "from": [
+      "COM_GRP/XCSXPA_D.PVR"
+    ],
+    "size": [
+      256,
+      238
+    ]
+  },
+  "faces/allure-e.png": {
+    "from": [
+      "COM_GRP/XCSXPA_E.PVR"
+    ],
+    "size": [
+      256,
+      237
+    ]
+  },
+  "faces/allure-f.png": {
+    "from": [
+      "COM_GRP/XCSXPA_F.PVR"
+    ],
+    "size": [
+      256,
+      237
+    ]
+  },
+  "faces/allure-g.png": {
+    "from": [
+      "COM_GRP/XCSXPA_G.PVR"
+    ],
+    "size": [
+      256,
+      235
+    ]
+  },
+  "faces/allure-h.png": {
+    "from": [
+      "COM_GRP/XCSXPA_H.PVR"
+    ],
+    "size": [
+      256,
+      235
+    ]
+  },
+  "faces/allure-i.png": {
+    "from": [
+      "COM_GRP/XCSXPA_I.PVR"
+    ],
+    "size": [
+      256,
+      237
+    ]
+  },
+  "foes/android-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBSMAT_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      172,
+      170
+    ]
+  },
+  "foes/android.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBSMAT_A.CPR"
+    ],
+    "size": [
+      172,
+      170
+    ]
+  },
+  "foes/android.png": {
+    "from": [
+      "EGOGRP/XBSMAT_A.CPR"
+    ],
+    "size": [
+      172,
+      170
+    ]
+  },
+  "foes/biker-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBKH16_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      199,
+      170
+    ]
+  },
+  "foes/biker.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBKH16_A.CPR"
+    ],
+    "size": [
+      199,
+      170
+    ]
+  },
+  "foes/biker.png": {
+    "from": [
+      "EGOGRP/XBKH16_A.CPR"
+    ],
+    "size": [
+      199,
+      170
+    ]
+  },
+  "foes/capsule-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBKM03_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      203,
+      161
+    ]
+  },
+  "foes/capsule.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBKM03_A.CPR"
+    ],
+    "size": [
+      203,
+      161
+    ]
+  },
+  "foes/capsule.png": {
+    "from": [
+      "EGOGRP/XBKM03_A.CPR"
+    ],
+    "size": [
+      203,
+      161
+    ]
+  },
+  "foes/crawler-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBKB28_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      253,
+      157
+    ]
+  },
+  "foes/crawler.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBKB28_A.CPR"
+    ],
+    "size": [
+      253,
+      157
+    ]
+  },
+  "foes/crawler.png": {
+    "from": [
+      "EGOGRP/XBKB28_A.CPR"
+    ],
+    "size": [
+      253,
+      157
+    ]
+  },
+  "foes/faces-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBKG10_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      213,
+      168
+    ]
+  },
+  "foes/faces.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBKG10_A.CPR"
+    ],
+    "size": [
+      213,
+      168
+    ]
+  },
+  "foes/faces.png": {
+    "from": [
+      "EGOGRP/XBKG10_A.CPR"
+    ],
+    "size": [
+      213,
+      168
+    ]
+  },
+  "foes/flayed-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBSMS6_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      146,
+      170
+    ]
+  },
+  "foes/flayed.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBSMS6_A.CPR"
+    ],
+    "size": [
+      146,
+      170
+    ]
+  },
+  "foes/flayed.png": {
+    "from": [
+      "EGOGRP/XBSMS6_A.CPR"
+    ],
+    "size": [
+      146,
+      170
+    ]
+  },
+  "foes/goat-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBSM22_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      201,
+      170
+    ]
+  },
+  "foes/goat.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBSM22_A.CPR"
+    ],
+    "size": [
+      201,
+      170
+    ]
+  },
+  "foes/goat.png": {
+    "from": [
+      "EGOGRP/XBSM22_A.CPR"
+    ],
+    "size": [
+      201,
+      170
+    ]
+  },
+  "foes/hound-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBKB29_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      216,
+      170
+    ]
+  },
+  "foes/hound.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBKB29_A.CPR"
+    ],
+    "size": [
+      216,
+      170
+    ]
+  },
+  "foes/hound.png": {
+    "from": [
+      "EGOGRP/XBKB29_A.CPR"
+    ],
+    "size": [
+      216,
+      170
+    ]
+  },
+  "foes/machine-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBKF01_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      158,
+      163
+    ]
+  },
+  "foes/machine.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBKF01_A.CPR"
+    ],
+    "size": [
+      158,
+      163
+    ]
+  },
+  "foes/machine.png": {
+    "from": [
+      "EGOGRP/XBKF01_A.CPR"
+    ],
+    "size": [
+      158,
+      163
+    ]
+  },
+  "foes/mantis-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBSMB4_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      189,
+      170
+    ]
+  },
+  "foes/mantis.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBSMB4_A.CPR"
+    ],
+    "size": [
+      189,
+      170
+    ]
+  },
+  "foes/mantis.png": {
+    "from": [
+      "EGOGRP/XBSMB4_A.CPR"
+    ],
+    "size": [
+      189,
+      170
+    ]
+  },
+  "foes/nun-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBSM11_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      90,
+      117
+    ]
+  },
+  "foes/nun.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBSM11_A.CPR"
+    ],
+    "size": [
+      90,
+      117
+    ]
+  },
+  "foes/nun.png": {
+    "from": [
+      "EGOGRP/XBSM11_A.CPR"
+    ],
+    "size": [
+      90,
+      117
+    ]
+  },
+  "foes/pumpkin-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBKB26_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      179,
+      148
+    ]
+  },
+  "foes/pumpkin.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBKB26_A.CPR"
+    ],
+    "size": [
+      179,
+      148
+    ]
+  },
+  "foes/pumpkin.png": {
+    "from": [
+      "EGOGRP/XBKB26_A.CPR"
+    ],
+    "size": [
+      179,
+      148
+    ]
+  },
+  "foes/puppeteer-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBKB34_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      256,
+      171
+    ]
+  },
+  "foes/puppeteer.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBKB34_A.CPR"
+    ],
+    "size": [
+      256,
+      171
+    ]
+  },
+  "foes/puppeteer.png": {
+    "from": [
+      "EGOGRP/XBKB34_A.CPR"
+    ],
+    "size": [
+      256,
+      171
+    ]
+  },
+  "foes/red-giant-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBSMUG_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      220,
+      170
+    ]
+  },
+  "foes/red-giant.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBSMUG_A.CPR"
+    ],
+    "size": [
+      220,
+      170
+    ]
+  },
+  "foes/red-giant.png": {
+    "from": [
+      "EGOGRP/XBSMUG_A.CPR"
+    ],
+    "size": [
+      220,
+      170
+    ]
+  },
+  "foes/ribcage-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBSM20_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      137,
+      145
+    ]
+  },
+  "foes/ribcage.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBSM20_A.CPR"
+    ],
+    "size": [
+      137,
+      145
+    ]
+  },
+  "foes/ribcage.png": {
+    "from": [
+      "EGOGRP/XBSM20_A.CPR"
+    ],
+    "size": [
+      137,
+      145
+    ]
+  },
+  "foes/serpent-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBSMS4_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      150,
+      148
+    ]
+  },
+  "foes/serpent.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBSMS4_A.CPR"
+    ],
+    "size": [
+      150,
+      148
+    ]
+  },
+  "foes/serpent.png": {
+    "from": [
+      "EGOGRP/XBSMS4_A.CPR"
+    ],
+    "size": [
+      150,
+      148
+    ]
+  },
+  "foes/smiley-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBKB01_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      136,
+      168
+    ]
+  },
+  "foes/smiley.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBKB01_A.CPR"
+    ],
+    "size": [
+      136,
+      168
+    ]
+  },
+  "foes/smiley.png": {
+    "from": [
+      "EGOGRP/XBKB01_A.CPR"
+    ],
+    "size": [
+      136,
+      168
+    ]
+  },
+  "foes/spider-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBKM01_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      146,
+      170
+    ]
+  },
+  "foes/spider.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBKM01_A.CPR"
+    ],
+    "size": [
+      146,
+      170
+    ]
+  },
+  "foes/spider.png": {
+    "from": [
+      "EGOGRP/XBKM01_A.CPR"
+    ],
+    "size": [
+      146,
+      170
+    ]
+  },
+  "foes/stilts-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBSM21_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      157,
+      150
+    ]
+  },
+  "foes/stilts.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBSM21_A.CPR"
+    ],
+    "size": [
+      157,
+      150
+    ]
+  },
+  "foes/stilts.png": {
+    "from": [
+      "EGOGRP/XBSM21_A.CPR"
+    ],
+    "size": [
+      157,
+      150
+    ]
+  },
+  "foes/veiled-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBSMUA_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      135,
+      156
+    ]
+  },
+  "foes/veiled.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBSMUA_A.CPR"
+    ],
+    "size": [
+      135,
+      156
+    ]
+  },
+  "foes/veiled.png": {
+    "from": [
+      "EGOGRP/XBSMUA_A.CPR"
+    ],
+    "size": [
+      135,
+      156
+    ]
+  },
+  "foes/violet-ghost-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBKB07_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      129,
+      164
+    ]
+  },
+  "foes/violet-ghost.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBKB07_A.CPR"
+    ],
+    "size": [
+      129,
+      164
+    ]
+  },
+  "foes/violet-ghost.png": {
+    "from": [
+      "EGOGRP/XBKB07_A.CPR"
+    ],
+    "size": [
+      129,
+      164
+    ]
+  },
+  "foes/walker-act.gif": {
+    "frames": 12,
+    "from": [
+      "EGOGRP/XBSMH3_A.CPR"
+    ],
+    "ms": 1320,
+    "size": [
+      256,
+      159
+    ]
+  },
+  "foes/walker.gif": {
+    "frames": 4,
+    "from": [
+      "EGOGRP/XBSMH3_A.CPR"
+    ],
+    "size": [
+      256,
+      159
+    ]
+  },
+  "foes/walker.png": {
+    "from": [
+      "EGOGRP/XBSMH3_A.CPR"
+    ],
+    "size": [
+      256,
+      159
+    ]
+  },
+  "fx/burst-gold.png": {
+    "frames": 32,
+    "from": [
+      "EFF_GRP/XEM_R007.PVR"
+    ],
+    "size": [
+      2048,
+      128
+    ]
+  },
+  "fx/burst-red.png": {
+    "frames": 32,
+    "from": [
+      "EFF_GRP/XEM_R008.PVR"
+    ],
+    "size": [
+      2048,
+      128
+    ]
+  },
+  "fx/flame-blue.png": {
+    "frames": 16,
+    "from": [
+      "EFF_GRP/XEM_A000.PVR"
+    ],
+    "size": [
+      2048,
+      128
+    ]
+  },
+  "ghosts/ghost-a.png": {
+    "from": [
+      "COM_GRP/XGTGST_A.PVR"
+    ],
+    "size": [
+      212,
+      225
+    ]
+  },
+  "ghosts/ghost-b.png": {
+    "from": [
+      "COM_GRP/XGTGST_B.PVR"
+    ],
+    "size": [
+      171,
+      223
+    ]
+  },
+  "ghosts/ghost-c.png": {
+    "from": [
+      "COM_GRP/XGTGST_C.PVR"
+    ],
+    "size": [
+      222,
+      235
+    ]
+  },
+  "ghosts/ghost-d.png": {
+    "from": [
+      "COM_GRP/XGTGST_D.PVR"
+    ],
+    "size": [
+      243,
+      232
+    ]
+  },
+  "ghosts/ghost-e.png": {
+    "from": [
+      "COM_GRP/XGTGST_E.PVR"
+    ],
+    "size": [
+      238,
+      241
+    ]
+  },
+  "ghosts/ghost-f.png": {
+    "from": [
+      "COM_GRP/XGTGST_F.PVR"
+    ],
+    "size": [
+      232,
+      228
+    ]
+  },
+  "ghosts/ghost-g.png": {
+    "from": [
+      "COM_GRP/XGTGST_G.PVR"
+    ],
+    "size": [
+      256,
+      256
+    ]
+  },
+  "ghosts/ghost-h.png": {
+    "from": [
+      "COM_GRP/XGTGST_H.PVR"
+    ],
+    "size": [
+      241,
+      241
+    ]
+  },
+  "ghosts/ghost-i.png": {
+    "from": [
+      "COM_GRP/XGTGST_I.PVR"
+    ],
+    "size": [
+      241,
+      241
+    ]
+  },
+  "ghosts/ghost-j.png": {
+    "from": [
+      "COM_GRP/XGTGST_J.PVR"
+    ],
+    "size": [
+      250,
+      240
+    ]
+  },
+  "ghosts/ghost-k.png": {
+    "from": [
+      "COM_GRP/XGTGST_K.PVR"
+    ],
+    "size": [
+      251,
+      256
+    ]
+  },
+  "ghosts/ghost-l.png": {
+    "from": [
+      "COM_GRP/XGTGST_L.PVR"
+    ],
+    "size": [
+      256,
+      256
+    ]
+  },
+  "ghosts/ghost-m.png": {
+    "from": [
+      "COM_GRP/XGTGST_M.PVR"
+    ],
+    "size": [
+      252,
+      253
+    ]
+  },
+  "ghosts/ghost-n.png": {
+    "from": [
+      "COM_GRP/XGTGST_N.PVR"
+    ],
+    "size": [
+      241,
+      242
+    ]
+  },
+  "ghosts/ghost-o.png": {
+    "from": [
+      "COM_GRP/XGTGST_O.PVR"
+    ],
+    "size": [
+      223,
+      234
+    ]
+  },
+  "ghosts/ghost-p.png": {
+    "from": [
+      "COM_GRP/XGTGST_P.PVR"
+    ],
+    "size": [
+      227,
+      228
+    ]
+  },
+  "ghosts/ghost-q.png": {
+    "from": [
+      "COM_GRP/XGTGST_Q.PVR"
+    ],
+    "size": [
+      244,
+      224
+    ]
+  },
+  "ghosts/ghost-r.png": {
+    "from": [
+      "COM_GRP/XGTGST_R.PVR"
+    ],
+    "size": [
+      218,
+      213
+    ]
+  },
+  "ghosts/ghost-s.png": {
+    "from": [
+      "COM_GRP/XGTGST_S.PVR"
+    ],
+    "size": [
+      230,
+      240
+    ]
+  },
+  "ghosts/ghost-t.png": {
+    "from": [
+      "COM_GRP/XGTGST_T.PVR"
+    ],
+    "size": [
+      242,
+      222
+    ]
+  },
+  "icons/amulet.png": {
+    "from": [
+      "ITEMGRP/XITACS00.PVR"
+    ],
+    "size": [
+      111,
+      117
+    ]
+  },
+  "icons/brooch.png": {
+    "from": [
+      "ITEMGRP/XITACS06.PVR"
+    ],
+    "size": [
+      60,
+      86
+    ]
+  },
+  "icons/cross.png": {
+    "from": [
+      "ITEMGRP/XITACS07.PVR"
+    ],
+    "size": [
+      86,
+      96
+    ]
+  },
+  "icons/crystal-blue.png": {
+    "from": [
+      "ITEMGRP/XITEVT50.PVR"
+    ],
+    "size": [
+      128,
+      113
+    ]
+  },
+  "icons/crystal-green.png": {
+    "from": [
+      "ITEMGRP/XITEVT44.PVR"
+    ],
+    "size": [
+      128,
+      113
+    ]
+  },
+  "icons/crystal-red.png": {
+    "from": [
+      "ITEMGRP/XITEVT40.PVR"
+    ],
+    "size": [
+      128,
+      113
+    ]
+  },
+  "icons/crystal-violet.png": {
+    "from": [
+      "ITEMGRP/XITEVT47.PVR"
+    ],
+    "size": [
+      128,
+      114
+    ]
+  },
+  "icons/crystal-yellow.png": {
+    "from": [
+      "ITEMGRP/XITEVT42.PVR"
+    ],
+    "size": [
+      128,
+      113
+    ]
+  },
+  "icons/cube-blue.png": {
+    "from": [
+      "ITEMGRP/XITEVT12.PVR"
+    ],
+    "size": [
+      85,
+      88
+    ]
+  },
+  "icons/cube-green.png": {
+    "from": [
+      "ITEMGRP/XITEVT14.PVR"
+    ],
+    "size": [
+      85,
+      88
+    ]
+  },
+  "icons/cube-pink.png": {
+    "from": [
+      "ITEMGRP/XITEVT13.PVR"
+    ],
+    "size": [
+      85,
+      88
+    ]
+  },
+  "icons/cursor-staff.png": {
+    "from": [
+      "ITEMGRP/XITWEP06.PVR"
+    ],
+    "size": [
+      32,
+      32
+    ]
+  },
+  "icons/disc.png": {
+    "from": [
+      "ITEMGRP/XITEVT52.PVR"
+    ],
+    "size": [
+      123,
+      127
+    ]
+  },
+  "icons/eye-lens.png": {
+    "from": [
+      "ITEMGRP/XITACS03.PVR"
+    ],
+    "size": [
+      112,
+      115
+    ]
+  },
+  "icons/guide.png": {
+    "from": [
+      "ITEMGRP/XITEVT56.PVR"
+    ],
+    "size": [
+      96,
+      127
+    ]
+  },
+  "icons/orb-amber.png": {
+    "from": [
+      "ITEMGRP/XITCOM13.PVR"
+    ],
+    "size": [
+      79,
+      80
+    ]
+  },
+  "icons/orb-black.png": {
+    "from": [
+      "ITEMGRP/XITCOM14.PVR"
+    ],
+    "size": [
+      71,
+      72
+    ]
+  },
+  "icons/orb-face.png": {
+    "from": [
+      "ITEMGRP/XITCOM20.PVR"
+    ],
+    "size": [
+      73,
+      73
+    ]
+  },
+  "icons/orb-ice.png": {
+    "from": [
+      "ITEMGRP/XITCOM17.PVR"
+    ],
+    "size": [
+      74,
+      74
+    ]
+  },
+  "icons/orb-skull.png": {
+    "from": [
+      "ITEMGRP/XITCOM21.PVR"
+    ],
+    "size": [
+      73,
+      73
+    ]
+  },
+  "icons/orb-storm.png": {
+    "from": [
+      "ITEMGRP/XITCOM18.PVR"
+    ],
+    "size": [
+      73,
+      74
+    ]
+  },
+  "icons/pass.png": {
+    "from": [
+      "ITEMGRP/XITEVT35.PVR"
+    ],
+    "size": [
+      128,
+      125
+    ]
+  },
+  "icons/ring.png": {
+    "from": [
+      "ITEMGRP/XITEVT38.PVR"
+    ],
+    "size": [
+      113,
+      116
+    ]
+  },
+  "icons/rosary.png": {
+    "from": [
+      "ITEMGRP/XITACS01.PVR"
+    ],
+    "size": [
+      128,
+      125
+    ]
+  },
+  "icons/serpent-charm.png": {
+    "from": [
+      "ITEMGRP/XITAMR01.PVR"
+    ],
+    "size": [
+      119,
+      125
+    ]
+  },
+  "icons/snowman.png": {
+    "from": [
+      "ITEMGRP/XITEVT08.PVR"
+    ],
+    "size": [
+      127,
+      125
+    ]
+  },
+  "icons/spear.png": {
+    "from": [
+      "ITEMGRP/XITWEP09.PVR"
+    ],
+    "size": [
+      117,
+      118
+    ]
+  },
+  "icons/staff.png": {
+    "from": [
+      "ITEMGRP/XITWEP06.PVR"
+    ],
+    "size": [
+      116,
+      116
+    ]
+  },
+  "icons/syringe.png": {
+    "from": [
+      "ITEMGRP/XITCOM00.PVR"
+    ],
+    "size": [
+      123,
+      128
+    ]
+  },
+  "icons/talisman.png": {
+    "from": [
+      "ITEMGRP/XITACS02.PVR"
+    ],
+    "size": [
+      62,
+      128
+    ]
+  },
+  "icons/tome.png": {
+    "from": [
+      "ITEMGRP/XITEVT07.PVR"
+    ],
+    "size": [
+      128,
+      120
+    ]
+  },
+  "icons/vial-blue.png": {
+    "from": [
+      "ITEMGRP/XITCOM25.PVR"
+    ],
+    "size": [
+      126,
+      128
+    ]
+  },
+  "icons/vial-green.png": {
+    "from": [
+      "ITEMGRP/XITCOM26.PVR"
+    ],
+    "size": [
+      126,
+      128
+    ]
+  },
+  "logo/no-data.png": {
+    "from": [
+      "DICGRP/MASK00_A.PVR"
+    ],
+    "size": [
+      256,
+      256
+    ]
+  },
+  "logo/wordmark-plain.png": {
+    "from": [
+      "ETC_DATA/title.cpr"
+    ],
+    "size": [
+      458,
+      126
+    ]
+  },
+  "logo/wordmark-white.png": {
+    "from": [
+      "ETC_DATA/title.cpr"
+    ],
+    "size": [
+      237,
+      98
+    ]
+  },
+  "logo/wordmark.png": {
+    "from": [
+      "ETC_DATA/title.cpr"
+    ],
+    "size": [
+      458,
+      180
+    ]
+  },
+  "music/bgm-88.wav": {
+    "from": [
+      "BGMADX/BGM_88A.ADX"
+    ],
+    "seconds": 20.61
+  },
+  "music/bgm-89.wav": {
+    "from": [
+      "BGMADX/BGM_89B.ADX"
+    ],
+    "seconds": 17.42
+  },
+  "music/btl-08.wav": {
+    "from": [
+      "BGMADX/BTL_08B.ADX"
+    ],
+    "seconds": 32.51
+  },
+  "music/btl-09.wav": {
+    "from": [
+      "BGMADX/BTL_09B.ADX"
+    ],
+    "seconds": 31.08
+  },
+  "music/div-03.wav": {
+    "from": [
+      "BGMADX/DIV_03B.ADX"
+    ],
+    "seconds": 18.28
+  },
+  "music/end-01.wav": {
+    "from": [
+      "BGMADX/END_01B.ADX"
+    ],
+    "seconds": 46.53
+  },
+  "places/amagasaki-a.jpg": {
+    "from": [
+      "CYB_GRP/XPAMA__A.PVR"
+    ],
+    "size": [
+      256,
+      192
+    ]
+  },
+  "places/amagasaki-b.jpg": {
+    "from": [
+      "CYB_GRP/XPAMA__B.PVR"
+    ],
+    "size": [
+      256,
+      192
+    ]
+  },
+  "places/bar.jpg": {
+    "from": [
+      "MIN_GRP/XPEL1__D.PVR"
+    ],
+    "size": [
+      448,
+      240
+    ]
+  },
+  "places/chapel.jpg": {
+    "from": [
+      "MIN_GRP/XPCHCH_D.PVR"
+    ],
+    "size": [
+      448,
+      240
+    ]
+  },
+  "places/church-bridge-a.jpg": {
+    "from": [
+      "CYB_GRP/XPCHA1_A.PVR"
+    ],
+    "size": [
+      256,
+      192
+    ]
+  },
+  "places/church-bridge-b.jpg": {
+    "from": [
+      "CYB_GRP/XPCHA1_B.PVR"
+    ],
+    "size": [
+      256,
+      192
+    ]
+  },
+  "places/clinic.jpg": {
+    "from": [
+      "MIN_GRP/XPKP10_D.PVR"
+    ],
+    "size": [
+      448,
+      240
+    ]
+  },
+  "places/eden-a.jpg": {
+    "from": [
+      "CYB_GRP/XPEDEN_A.PVR"
+    ],
+    "size": [
+      256,
+      192
+    ]
+  },
+  "places/eden-b.jpg": {
+    "from": [
+      "CYB_GRP/XPEDEN_B.PVR"
+    ],
+    "size": [
+      256,
+      192
+    ]
+  },
+  "places/factory.jpg": {
+    "from": [
+      "MIN_GRP/XPFACT_D.PVR"
+    ],
+    "size": [
+      448,
+      240
+    ]
+  },
+  "places/midian-alley.jpg": {
+    "from": [
+      "CYB_GRP/XPMIDI_A.PVR"
+    ],
+    "size": [
+      256,
+      192
+    ]
+  },
+  "places/midian-moon.jpg": {
+    "from": [
+      "CYB_GRP/XPMIDI_B.PVR"
+    ],
+    "size": [
+      256,
+      192
+    ]
+  },
+  "places/midian-neon.jpg": {
+    "from": [
+      "CYB_GRP/XPMIDO_B.PVR"
+    ],
+    "size": [
+      256,
+      192
+    ]
+  },
+  "places/midian-street.jpg": {
+    "from": [
+      "CYB_GRP/XPMIDO_A.PVR"
+    ],
+    "size": [
+      256,
+      192
+    ]
+  },
+  "places/pawnshop.jpg": {
+    "from": [
+      "MIN_GRP/XPITEM_D.PVR"
+    ],
+    "size": [
+      497,
+      240
+    ]
+  },
+  "places/ruined-room-a.jpg": {
+    "from": [
+      "CYB_GRP/XPROOM_A.PVR"
+    ],
+    "size": [
+      256,
+      256
+    ]
+  },
+  "places/ruined-room-b.jpg": {
+    "from": [
+      "CYB_GRP/XPROOM_B.PVR"
+    ],
+    "size": [
+      256,
+      256
+    ]
+  },
+  "places/sickroom.jpg": {
+    "from": [
+      "MIN_GRP/XPHUK2_D.PVR"
+    ],
+    "size": [
+      390,
+      240
+    ]
+  },
+  "places/specimens.jpg": {
+    "from": [
+      "MIN_GRP/XPKP11_D.PVR"
+    ],
+    "size": [
+      482,
+      240
+    ]
+  },
+  "places/taofanron.jpg": {
+    "from": [
+      "MIN_GRP/XPDIA__D.PVR"
+    ],
+    "size": [
+      448,
+      240
+    ]
+  },
+  "places/tunnel-a.jpg": {
+    "from": [
+      "CYB_GRP/XPTUN__A.PVR"
+    ],
+    "size": [
+      256,
+      193
+    ]
+  },
+  "places/tunnel-b.jpg": {
+    "from": [
+      "CYB_GRP/XPTUN__B.PVR"
+    ],
+    "size": [
+      256,
+      192
+    ]
+  },
+  "places/underpass.jpg": {
+    "from": [
+      "MIN_GRP/XPHIR2_D.PVR"
+    ],
+    "size": [
+      448,
+      240
+    ]
+  },
+  "places/ward.jpg": {
+    "from": [
+      "MIN_GRP/XPKKIO_D.PVR"
+    ],
+    "size": [
+      448,
+      240
+    ]
+  },
+  "tiles/tile-eyes.png": {
+    "from": [
+      "COM_GRP/XGBEF7_C.PVR"
+    ],
+    "size": [
+      256,
+      256
+    ]
+  },
+  "tiles/tile-faces.png": {
+    "from": [
+      "COM_GRP/XGBEF8_C.PVR"
+    ],
+    "size": [
+      256,
+      256
+    ]
+  },
+  "tiles/tile-green.png": {
+    "from": [
+      "COM_GRP/XGBEF3_C.PVR"
+    ],
+    "size": [
+      256,
+      256
+    ]
+  },
+  "tiles/tile-red.png": {
+    "from": [
+      "COM_GRP/XGBEF2_C.PVR"
+    ],
+    "size": [
+      256,
+      256
+    ]
+  },
+  "tiles/tile-rust.png": {
+    "from": [
+      "COM_GRP/XGBEF5_C.PVR"
+    ],
+    "size": [
+      256,
+      256
+    ]
+  },
+  "tiles/tile-swirl.png": {
+    "from": [
+      "COM_GRP/XGBEF6_C.PVR"
+    ],
+    "size": [
+      256,
+      256
+    ]
+  },
+  "tiles/tile-vortex.png": {
+    "from": [
+      "COM_GRP/XGBEF9_C.PVR"
+    ],
+    "size": [
+      256,
+      256
+    ]
+  }
+}
